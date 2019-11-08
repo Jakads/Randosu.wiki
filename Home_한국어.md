@@ -15,7 +15,7 @@
   * [osu!mania](#osu-mania)
     + [Scatter](#scatter)
     + [Proportion of Switching Columns](#proportion-of-switching-columns)
-- [Result File Names / Difficulty Names](#result-file-names---difficulty-names)
+- [Result File Names / Difficulty Names Syntax](#result-file-names---difficulty-names-syntax)
   * [osu!standard & osu!catch](#osu-standard---osu-catch-1)
     + [True Random Off](#true-random-off)
     + [True Random On](#true-random-on)
@@ -130,7 +130,7 @@
 - 이 값은 열을 바꿀 노트의 비율을 설정합니다.
 - 이 값을 낮게 할수록 주로 맵이 쉬워집니다.
 
-# Result File Names / Difficulty Names
+# Result File Names / Difficulty Names Syntax
 
 무작위로 뒤섞인 .osu 파일은 원본 .osu와 같은 경로에 생성됩니다. 생성된 .osu 파일명은 다음을 의미합니다.
 

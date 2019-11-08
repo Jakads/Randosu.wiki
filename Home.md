@@ -17,7 +17,7 @@
   * [osu!mania](#osu-mania)
     + [Scatter](#scatter)
     + [Proportion of Switching Columns](#proportion-of-switching-columns)
-- [Result File Names / Difficulty Names](#result-file-names---difficulty-names)
+- [Result File Names / Difficulty Names Syntax](#result-file-names---difficulty-names-syntax)
   * [osu!standard & osu!catch](#osu-standard---osu-catch-1)
     + [True Random Off](#true-random-off)
     + [True Random On](#true-random-on)
@@ -119,7 +119,7 @@ Place notes randomly on the screen but on the beat, and then run this program! :
 - This argument specifies the proportion of changing the column of a given note.
 - The lower the value, the easier the map usually gets.
 
-# Result File Names / Difficulty Names
+# Result File Names / Difficulty Names Syntax
 
 Randomized .osu files will be created right where your original .osu file is. Here's what the names of the generated files mean.
 
