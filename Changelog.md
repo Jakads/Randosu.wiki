@@ -19,12 +19,15 @@ This changelog strictly follows https://keepachangelog.com
 
 ### Added
 
-- standard: Random change in angles now follow duration between objects, making streams feel like streams and jumps feel like jumps
+- standard: Random change in angles now follow duration between objects, making streams feel more like streams and jumps feel more like jumps.  
+Maximum angle possible is 180 degrees, and such value is only possible if the objects are more than 1/2 snaps apart.
 
 ### Changed
 
 - taiko, mania: Changed "Chances" to "Proportions" so it guarantees a certain amount of randomization
 - mania: Scatter now only avoid 16+th jacks, just like it's supposed to
+- standard, catch: Corners the object if and only if the object is impossible to place.  
+Before it cornered by intuition. Now it corners by calculation.
 
 ### Fixed
 
@@ -40,6 +43,7 @@ This changelog strictly follows https://keepachangelog.com
 
 - Automatically open GitHub Issue Report page after crash.
 - Display a random text in the intro and in the crash report. (kinda like minecraft)
+- standard, catch: Corners the object if the spacing is too big to place the next one not out of bounds
 
 ### Fixed
 
