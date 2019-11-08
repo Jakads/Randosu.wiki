@@ -62,7 +62,7 @@ Before it cornered by intuition. Now it corners by calculation.
 - Automatically check newer updates, and download/apply upon user's request.
 - Output a crashlog if the program crashes during randomization.
 
-[Unreleased]: https://github.com/jakads/Randosu/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/jakads/Randosu/compare/v0.2.0...HEAD
 [0.2.0]: https://github.com/jakads/Randosu/compare/v0.1.1...v0.2.0
 [0.1.1]: https://github.com/jakads/Randosu/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/jakads/Randosu/releases/tag/v0.1.0
