@@ -1,26 +1,51 @@
 # Changelog
 
-This changelog semi-strictly follows https://keepachangelog.com
+This changelog strictly follows https://keepachangelog.com
 
 ## [Unreleased]
 
 - Debug feature (Secret settings)
+- Enable detailed logging
 - Language feature
 - More randomization options
 - Friendlier UI using TKinter
 - Auto-select .osu file to randomize using osu client (something like osu!StreamCompanion's Now Playing feature)
-- Chances of switching -> Proportions of switching
-- Make scatter only avoid 16+th jacks
+- Calculate the end of sliders to prevent sliderends going out of bounds
+  * Any help about this is greatly appreciated
+
+## [0.2.0] : 2019-11-09
+
+***Even More Random Update***
+
+### Added
+
+- standard: Random change in angles now follow duration between objects, making streams feel like streams and jumps feel like jumps
+
+### Changed
+
+- taiko, mania: Changed "Chances" to "Proportions" so it guarantees a certain amount of randomization
+- mania: Scatter now only avoid 16+th jacks, just like it's supposed to
+
+### Fixed
+
+- Fix crashlog to put a newline after a random text
+- Fix program exiting without any key prompt
+- mania: Fix crashing when x-value is not exactly in precalculated "col list"
 
 ## [0.1.1] : 2019-11-08
 
 ***Auto-update... Update***
 
+### Added
+
+- Automatically open GitHub Issue Report page after crash.
+- Display a random text in the intro and in the crash report. (kinda like minecraft)
+
 ### Fixed
 
-- #2 - Auto-update wasn't working at all.
+- Fix auto-update to make it actually functional.
 
-## [0.1] : 2019-11-08
+## [0.1.0] : 2019-11-08
 
 ***The Epic Start***  
 **WARNING: THIS VERSION DOES NOT SUPPORT AUTO-UPDATE DUE TO MISTAKES IN CODES**  
@@ -28,7 +53,12 @@ This changelog semi-strictly follows https://keepachangelog.com
 
 ### Added
 
-- **Initial Release**
-- Supports all modes with unique randomization method and arguments for each.
+- Initial Release
+- Support all modes with unique randomization method and arguments for each.
 - Automatically check newer updates, and download/apply upon user's request.
-- Outputs a crashlog if the program crashes during randomization.
+- Output a crashlog if the program crashes during randomization.
+
+[Unreleased]: https://github.com/jakads/Randosu/compare/v0.1.2...HEAD
+[0.2.0]: https://github.com/jakads/Randosu/compare/v0.1.1...v0.2.0
+[0.1.1]: https://github.com/jakads/Randosu/compare/v0.1.0...v0.1.1
+[0.1.0]: https://github.com/jakads/Randosu/releases/tag/v0.1.0
