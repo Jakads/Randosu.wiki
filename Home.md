@@ -1,8 +1,11 @@
+한국어 버젼은 [여기](https://github.com/jakads/Randosu/wiki/Home_한국어)
+
 # Table of Contents
 
 - [Rand(osu!)](#rand-osu--)
 - [How to use](#how-to-use)
 - [How to use like a *GAMER*](#how-to-use-like-a--gamer-)
+- [Disclaimer](#disclaimer)
 - [Arguments](#arguments)
   * [Seed](#seed)
   * [osu!standard & osu!catch](#osu-standard---osu-catch)
@@ -27,23 +30,23 @@
 
 # Rand(osu!)
 
-Rand(osu!) is a Python3 program that randomizes patterns in any maps in any gamemodes.
+**Rand(osu!)** is a Python3 program that randomizes patterns in any maps in any gamemodes.
 
 # How to use
 
-Drag an .osu file into randosu.py / randosu.exe and follow the instructions.\
-Like this:\
+Drag an .osu file into randosu.py / randosu.exe and follow the instructions.  
+Like this:  
 ![Yeet](https://cdn.discordapp.com/attachments/163634681500270593/642064497707581461/unknown.png)
 
 # How to use like a *GAMER*
 
-1. **osu!taiko Mirror Mod**\
-Set *Proportion of Switching Colors* to **100%** and you'll have a "Mirror" mode in Taiko.
+1. **I want Mirror Mod in osu!taiko**  
+Set *Proportion of Switching Colors* to **100%** and you'll have a "Mirror" mod in Taiko.
 
-2. **I Despise Jacks in osu!mania**\
-**Enable** *Scatter* and set *Chance of Switching Columns* to **0%** to keep the original pattern AND replace as many jacks as possible.
+2. **I Despise Jacks in osu!mania**  
+**Enable** *Scatter* and set *Proportion of Switching Columns* to **0%** to keep the original pattern AND replace as many jacks as possible.
 
-3. **I want a minijack challenge in osu!mania**\
+3. **I want a minijack challenge in osu!mania**  
 **Disable** *Scatter* and adjust *Proportion of Switching Columns* like below:
 
 - **Easy**: 5~10%
@@ -52,8 +55,13 @@ Set *Proportion of Switching Colors* to **100%** and you'll have a "Mirror" mode
 - **Insane**: 35~55%
 - **Torture**: 55~100%
 
-4. **Auto-map**\
+4. **Mapping is so bothersome**  
 Place notes randomly on the screen but on the beat, and then run this program! :D
+
+# Disclaimer
+
+* Please drag only one .osu file at a time!
+* Randomized result may differ by program version even with the same seed and arguments.
 
 # Arguments
 
@@ -61,7 +69,7 @@ Place notes randomly on the screen but on the beat, and then run this program! :
 
 - *Default: Current Timestamp*
 - Seed is used to initialize a random number generator. That means the same seed will create the same .osu file if used with the same arguments.
-- If left blank, Rand(osu!) will use the current timestamp (current time in seconds counting from 1970-01-01 00:00:00) as the seed.
+- If left blank, Rand(osu!) will use the current timestamp as the seed.
 
 ## osu!standard & osu!catch
 
@@ -102,13 +110,14 @@ Place notes randomly on the screen but on the beat, and then run this program! :
 - *Recommended: On*
 - In Lunatic Rave 2, there's a special option called Scatter, which is just like S-Random, except it avoids jacks at all costs.
 - This works the exact same in Rand(osu!). It will avoid the stupid jacks anywhere possible.
-- Bare in mind that all the arcade games supporting S-Random does not support this.
+- To compare with beatmania IIDX, Scatter Off is S-RANDOM, and Scatter On is H-RANDOM.
 
 ### Proportion of Switching Columns
 
 - *Default: 100%*
 - Rand(osu!) will displace notes to other available columns.
 - This argument specifies the proportion of changing the column of a given note.
+- The lower the value, the easier the map usually gets.
 
 # Result File Names / Difficulty Names
 
@@ -128,17 +137,17 @@ Randomized .osu files will be created right where your original .osu file is. He
 
 ## osu!taiko
 
-- Difficulty name: Randomized(*Chance of Switching Colors*%)\_*Seed*_*Original Difficulty Name*
-- File name: rand(*Chance of Switching Colors*)\_*Seed*_*Original Difficulty Name*.osu
+- Difficulty name: Randomized(*Proportion of Switching Colors*%)\_*Seed*_*Original Difficulty Name*
+- File name: rand(*Proportion of Switching Colors*)\_*Seed*_*Original Difficulty Name*.osu
 
 ## osu!mania
 
 ### Scatter Off
 
-- Difficulty name: Randomized(*Chance of Switching Columns*%)\_*Seed*_*Original Difficulty Name*
-- File name: rand(*Chance of Switching Columns*)\_*Seed*_*Original Difficulty Name*.osu
+- Difficulty name: Randomized(*Proportion of Switching Columns*%)\_*Seed*_*Original Difficulty Name*
+- File name: rand(*Proportion of Switching Columns*)\_*Seed*_*Original Difficulty Name*.osu
 
 ### Scatter On
 
-- Difficulty name: Scattered(*Chance of Switching Columns*%)\_*Seed*_*Original Difficulty Name*
-- File name: scat(*Chance of Switching Columns*)\_*Seed*_*Original Difficulty Name*.osu
+- Difficulty name: Scattered(*Proportion of Switching Columns*%)\_*Seed*_*Original Difficulty Name*
+- File name: scat(*Proportion of Switching Columns*)\_*Seed*_*Original Difficulty Name*.osu
