@@ -13,6 +13,14 @@ This changelog strictly follows https://keepachangelog.com
 - Calculate the end of sliders to prevent sliderends going out of bounds
   * Any help about this is greatly appreciated
 
+## [0.2.1] : 2019-11-09
+
+***Scatter was on the whole time Update***
+
+### Fixed
+
+- mania: Wasn't able to disable scatter option
+
 ## [0.2.0] : 2019-11-09
 
 ***Even More Random Update***
@@ -62,7 +70,9 @@ Before it cornered by intuition. Now it corners by calculation.
 - Automatically check newer updates, and download/apply upon user's request.
 - Output a crashlog if the program crashes during randomization.
 
-[Unreleased]: https://github.com/jakads/Randosu/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/jakads/Randosu/compare/v0.2.1...HEAD
+
+[0.2.1]: https://github.com/jakads/Randosu/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/jakads/Randosu/compare/v0.1.1...v0.2.0
 [0.1.1]: https://github.com/jakads/Randosu/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/jakads/Randosu/releases/tag/v0.1.0
