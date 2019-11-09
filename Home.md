@@ -47,21 +47,23 @@ Set *Proportion of Switching Colors* to **100%** and you'll have a "Mirror" mod 
 **Enable** *Scatter* and set *Proportion of Switching Columns* to **0%** to keep the original pattern AND replace as many jacks as possible.
 
 3. **I want a minijack challenge in osu!mania**  
-**Disable** *Scatter* and adjust *Proportion of Switching Columns* like below:
+**Disable** *Scatter* and adjust *Proportion of Switching Columns* like below:  
+Set higher for chords-oriented maps and set lower for stream-oriented maps.
 
 - **Easy**: 5~10%
-- **Normal**: 10~20%
-- **Hard**: 20~35%
-- **Insane**: 35~55%
-- **Torture**: 55~100%
+- **Normal**: 10~25%
+- **Hard**: 20~40%
+- **Insane**: 30~60%
+- **Torture**: 100% (Official games use this)
 
 4. **Mapping is so bothersome**  
 Place notes randomly on the screen but on the beat, and then run this program! :D
 
 # Disclaimer
 
-* Please drag only one .osu file at a time!
-* Randomized result may differ by program version even with the same seed and arguments.
+- Please drag only one .osu file at a time!
+- Randomized result may differ by program version even with the same seed and arguments.
+- Sliders might go out of bounds on osu!standard. Working on a fix.
 
 # Arguments
 
@@ -109,7 +111,7 @@ Place notes randomly on the screen but on the beat, and then run this program! :
 
 - *Recommended: On*
 - In Lunatic Rave 2, there's a special option called Scatter, which is just like S-Random, except it avoids jacks at all costs.
-- This works the exact same in Rand(osu!). It will avoid the stupid jacks anywhere possible.
+- This works the exact same in Rand(osu!). It avoids jacks 16th apart or shorter.
 - To compare with beatmania IIDX, Scatter Off is S-RANDOM, and Scatter On is H-RANDOM.
 
 ### Proportion of Switching Columns
