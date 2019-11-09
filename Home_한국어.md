@@ -118,7 +118,7 @@
 
 - *권장값: On*
 - Lunatic Rave 2에서, 랜덤 중에서 Scatter라는 옵션이 있습니다. 이 옵션은 S-Random처럼 노트를 무작위로 섞지만, 연타를 최대한 나오지 않도록 섞습니다.
-- 란도스에서도 동일한 기능입니다.
+- 란도스에서도 동일한 기능입니다. 16비트 이상의 연타를 최대한 없애줍니다.
 - beatmania IIDX와 비교하자면, Scatter를 끄면 S-RANDOM이고, Scatter를 키면 H-RANDOM입니다.
 
 ### Proportion of Switching Columns
