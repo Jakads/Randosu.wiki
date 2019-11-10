@@ -10,8 +10,10 @@ This changelog strictly follows https://keepachangelog.com
 - More randomization options
 - Friendlier UI using TKinter
 - Auto-select .osu file to randomize using osu client (something like osu!StreamCompanion's Now Playing feature)
+  * I have no idea how to do this though
 - Calculate the end of sliders to prevent sliderends going out of bounds
   * Any help about this is greatly appreciated
+- Customizable scatter in mania
 
 ## [0.2.1] : 2019-11-09
 
