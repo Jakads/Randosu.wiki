@@ -16,7 +16,7 @@
     + [Proportion of Switching Colors](#proportion-of-switching-colors)
   * [osu!mania](#osumania)
     + [Scatter](#scatter)
-    + [Avoid Jacks "x" and Shorter](#avoid-jacks--x--and-shorter)
+    + [Avoid Jacks "x" and Shorter](#avoid-jacks-x-and-shorter)
     + [Proportion of Switching Columns](#proportion-of-switching-columns)
 - [Result File Names / Difficulty Names Syntax](#result-file-names--difficulty-names-syntax)
   * [osu!standard & osu!catch](#osustandard--osucatch-1)
