@@ -16,6 +16,7 @@
     + [Proportion of Switching Colors](#proportion-of-switching-colors)
   * [osu!mania](#osumania)
     + [Scatter](#scatter)
+    + [Avoid Jacks "x" and Shorter](#avoid-jacks--x--and-shorter)
     + [Proportion of Switching Columns](#proportion-of-switching-columns)
 - [Result File Names / Difficulty Names Syntax](#result-file-names--difficulty-names-syntax)
   * [osu!standard & osu!catch](#osustandard--osucatch-1)
@@ -110,9 +111,29 @@ Place notes randomly on the screen but on the beat, and then run this program! :
 ### Scatter
 
 - *Recommended: On*
-- In Lunatic Rave 2, there's a special option called Scatter, which is just like S-Random, except it avoids jacks at all costs.
-- This works the exact same in Rand(osu!). It avoids jacks 16th apart or shorter.
+- In Lunatic Rave 2, there's a special option called Scatter, which is just like S-Random, except it avoids jacks 16th and shorter at all costs.
+- This works the exact same in Rand(osu!), except you can customize the snap value with the argument below.
 - To compare with beatmania IIDX, Scatter Off is S-RANDOM, and Scatter On is H-RANDOM.
+
+### Avoid Jacks "x" and Shorter
+
+- *Default: 1/4*
+
+- As mentioned above, Scatter displaces notes in order to avoid jacks equal or shorter than the snap value.
+
+- This argument sets said value, which makes practicing 1/4 minijacks with shitty 1/8 jacks removed possible.
+
+- "Snap" is a terminology used in osu!mania mapping, which divides a single beat with equal lengths.  
+  Here's a comparison with "Beat" or "Note" used in other rhythm games, which divides a single bar with equal lengths.
+
+  - 1/1 Snap = 4th Beat/Note
+  - 1/2 Snap = 8th Beat/Note
+  - 1/4 Snap = 16th Beat/Note
+  - 1/8 Snap = 32nd Beat/Note
+  - 1/16 Snap = 64th Beat/Note
+  - 1/3 Snap = 12th Beat/Note
+  - 1/6 Snap = 24th Beat/Note
+  - 1/12 Snap = 48th Beat/Note
 
 ### Proportion of Switching Columns
 
@@ -151,5 +172,5 @@ Randomized .osu files will be created right where your original .osu file is. He
 
 ### Scatter On
 
-- Difficulty name: Scattered(*Proportion of Switching Columns*%)\_*Seed*_*Original Difficulty Name*
-- File name: scat(*Proportion of Switching Columns*)\_*Seed*_*Original Difficulty Name*.osu
+- Difficulty name: Scattered(*Proportion of Switching Columns*%, No 1/*Snap* Jacks)\_*Seed*_*Original Difficulty Name*
+- File name: scat(*Proportion of Switching Columns*,*Snap*)\_*Seed*_*Original Difficulty Name*.osu

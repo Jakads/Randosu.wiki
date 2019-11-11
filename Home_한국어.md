@@ -14,6 +14,7 @@
     + [Proportion of Switching Colors](#proportion-of-switching-colors)
   * [매냐](#매냐)
     + [Scatter](#scatter)
+    + [Avoid Jacks "x" and Shorter](#avoid-jacks--x--and-shorter)
     + [Proportion of Switching Columns](#proportion-of-switching-columns)
 - [파일명 / 난이도명 형식](#파일명--난이도명-형식)
   * [스탠 & 캐치](#스탠--캐치-1)
@@ -119,9 +120,31 @@
 **스캐터**(흩뿌리다)
 
 - *권장값: On*
-- Lunatic Rave 2에서, 랜덤 중에서 Scatter라는 옵션이 있습니다. 이 옵션은 S-Random처럼 노트를 무작위로 섞지만, 연타를 최대한 나오지 않도록 섞습니다.
-- 란도스에서도 동일한 기능입니다. 16비트 이상의 연타를 최대한 없애줍니다.
+- Lunatic Rave 2에서, 랜덤 중에서 Scatter라는 옵션이 있습니다. 이 옵션은 S-Random처럼 노트를 무작위로 섞지만, 16비트 이상의 연타를 최대한 나오지 않도록 섞습니다.
+- 란도스에서도 동일한 기능입니다. 다만, 란도스에서는 몇 비트 이상의 연타를 지울 것인지 아래 입력값을 통하여 지정할 수 있습니다.
 - beatmania IIDX와 비교하자면, Scatter를 끄면 S-RANDOM이고, Scatter를 키면 H-RANDOM입니다.
+
+### Avoid Jacks "x" and Shorter
+
+**"x"스냅 이하의 연타 방지**
+
+- *기본값: 1/4*
+
+- 위에서 언급했듯이, Scatter는 어느 스냅 간격 이하의 연타를 지우기 위해 노트를 움직입니다.
+
+- 이 값은 그 스냅 간격을 정합니다. 따라서 4스냅 연타를 연습하면서 개같은 8스냅 연타를 나오지 않게 할 수 있습니다.
+
+- "스냅"은 오스매니아 매핑에 사용되는 용어로, 박자 하나를 등분하는 개수를 의미합니다.  
+  이를 마디 하나를 등분하는 개수를 의미하는 타 리듬 게임의 "비트"와 비교하자면 다음과 같습니다.
+
+  - 1스냅(1/1) = 4비트
+  - 2스냅(1/2) = 8비트
+  - 4스냅(1/4) = 16비트
+  - 8스냅(1/8) = 32비트
+  - 16스냅(1/16) = 64비트
+  - 3스냅(1/3) = 12비트
+  - 6스냅(1/6) = 24비트
+  - 12스냅(1/12) = 48비트
 
 ### Proportion of Switching Columns
 

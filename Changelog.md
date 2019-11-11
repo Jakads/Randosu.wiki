@@ -5,27 +5,47 @@ This changelog strictly follows https://keepachangelog.com
 ## [Unreleased]
 
 - Debug feature (Secret settings)
-- Enable detailed logging
 - Language feature
 - More randomization options
-- Friendlier UI using TKinter
+- Friendlier UI using TKinter/PyQt5
 - Auto-select .osu file to randomize using osu client (something like osu!StreamCompanion's Now Playing feature)
   * I have no idea how to do this though
 - Calculate the end of sliders to prevent sliderends going out of bounds
   * Any help about this is greatly appreciated
-- Customizable scatter in mania
+- True Random in Taiko
 
-## [0.2.1] : 2019-11-09
+## [0.3.0] : 2019-11-12
 
-***Scatter was on the whole time Update***
+#### ***Logging and Scattering Update***
+
+### Added
+
+- Crashlog now contains a whole lot information before, from importing BPMs and objects to randomization results per object, plus some secret debugging variables!  
+  Bare in mind that such crashlog will only be created if and only if the program runs into some problems.
+- HelpImStuckException has been added and will be catched by the program if the program takes 5 seconds to place the next object.  
+  This will occur the most often in standard maps containing several notes at once.
+- mania: Avoid Jacks "x" and Shorter argument has been added to let users customize Scatter settings.
+
+### Changed
+
+- mania: Hitsounds are now copied with the notes, which were dismissed during randomization process.
+- After changing the difficulty name, it now breaks out of the loop, resulting in faster parsing speed.
 
 ### Fixed
 
-- mania: Wasn't able to disable scatter option
+- Minor fixes around typos and phrasing.
+
+## [0.2.1] : 2019-11-09
+
+#### ***Scatter was on the whole time Update***
+
+### Fixed
+
+- mania: Wasn't able to disable scatter option.
 
 ## [0.2.0] : 2019-11-09
 
-***Even More Random Update***
+#### ***Even More Random Update***
 
 ### Added
 
@@ -41,13 +61,13 @@ Before it cornered by intuition. Now it corners by calculation.
 
 ### Fixed
 
-- Fix crashlog to put a newline after a random text
-- Fix program exiting without any key prompt
-- mania: Fix crashing when x-value is not exactly in precalculated "col list"
+- Fix crashlog to put a newline after a random text.
+- Fix program exiting without any key prompt.
+- mania: Fix crashing when x-value is not exactly in precalculated "col list".
 
 ## [0.1.1] : 2019-11-08
 
-***Auto-update... Update***
+#### ***Auto-update... Update***
 
 ### Added
 
@@ -61,9 +81,11 @@ Before it cornered by intuition. Now it corners by calculation.
 
 ## [0.1.0] : 2019-11-08
 
-***The Epic Start***  
-**WARNING: THIS VERSION DOES NOT SUPPORT AUTO-UPDATE DUE TO MISTAKES IN CODES**  
-**PLEASE DOWNLOAD THE LATEST VERSION IF YOU STILL HAVE THIS**
+#### ***The Epic Start***  
+
+#### **WARNING: THIS VERSION DOES NOT SUPPORT AUTO-UPDATE DUE TO MISTAKES IN CODES**  
+
+#### **PLEASE DOWNLOAD THE LATEST VERSION IF YOU STILL HAVE THIS**
 
 ### Added
 
@@ -72,8 +94,8 @@ Before it cornered by intuition. Now it corners by calculation.
 - Automatically check newer updates, and download/apply upon user's request.
 - Output a crashlog if the program crashes during randomization.
 
-[Unreleased]: https://github.com/jakads/Randosu/compare/v0.2.1...HEAD
-
+[Unreleased]: https://github.com/jakads/Randosu/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/jakads/Randosu/compare/v0.2.1...v0.3.0
 [0.2.1]: https://github.com/jakads/Randosu/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/jakads/Randosu/compare/v0.1.1...v0.2.0
 [0.1.1]: https://github.com/jakads/Randosu/compare/v0.1.0...v0.1.1
