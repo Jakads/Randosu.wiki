@@ -14,7 +14,7 @@
     + [Proportion of Switching Colors](#proportion-of-switching-colors)
   * [매냐](#매냐)
     + [Scatter](#scatter)
-    + [Avoid Jacks "x" and Shorter](#avoid-jacks--x--and-shorter)
+    + [Avoid Jacks "x" and Shorter](#avoid-jacks-x-and-shorter)
     + [Proportion of Switching Columns](#proportion-of-switching-columns)
 - [파일명 / 난이도명 형식](#파일명--난이도명-형식)
   * [스탠 & 캐치](#스탠--캐치-1)
