@@ -16,7 +16,7 @@ This changelog strictly follows https://keepachangelog.com
 
 ## [0.3.0] : 2019-11-12
 
-#### ***Logging and Scattering Update***
+#### ***HelpImStuckException Update***
 
 ### Added
 
