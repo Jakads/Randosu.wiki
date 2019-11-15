@@ -11,6 +11,7 @@
     + [Min Scale Factor & Max Scale Factor](#min-scale-factor---max-scale-factor)
     + [Chance of Red Anchors](#chance-of-red-anchors)
   * [태고](#태고)
+    + [True Random](#true-random-1)
     + [Proportion of Switching Colors](#proportion-of-switching-colors)
   * [매냐](#매냐)
     + [Scatter](#scatter)
@@ -21,6 +22,8 @@
     + [True Random Off](#true-random-off)
     + [True Random On](#true-random-on)
   * [태고](#태고-1)
+    + [True Random Off](#true-random-off-1)
+    + [True Random On](#true-random-on-1)
   * [매냐](#매냐-1)
     + [Scatter Off](#scatter-off)
     + [Scatter On](#scatter-on)
@@ -101,6 +104,15 @@
 
 ## 태고
 
+### True Random
+
+**진짜 랜덤**
+
+- *Recommended: On*
+- 란도스는 원본 태고 게임에서 사용하는 알고리즘을 채택하여, 원본 노트의 20%/50%/100%를 뽑아 색을 바꿉니다.
+- 이 방법은 이론상으론 충분히 맵을 뒤섞을 수 있지만, 원본 노트의 일부분을 고르는 특유의 방법 때문에 바뀌지 않은 패턴이 연달아 나올수도 있습니다.
+- 이 옵션을 키면 원본 맵을 참고하지 않고 무작위로 각 노트의 색을 지정하여, 더 나은 결과물을 낼 수도 있습니다.
+
 ### Proportion of Switching Colors
 
 **노트 색 바꾸는 비율**
@@ -173,8 +185,15 @@
 
 ## 태고
 
+### True Random Off
+
 - 난이도명: Randomized(*노트 색 바꾸는 비율*%)\_*시드*_*원본 난이도명*
 - 파일명: rand(*노트 색 바꾸는 비율*)\_*시드*_*원본 난이도명*.osu
+
+### True Random On
+
+- 난이도명: TrueRandomized\_*시드*_*원본 난이도명*
+- 파일명: truerand\_*시드*_*원본 난이도명*.osu
 
 ## 매냐
 
