@@ -96,6 +96,13 @@ Place notes randomly on the screen but on the beat, and then run this program! :
 
 ## osu!taiko
 
+### True Random
+
+- *Recommended: On*
+- Rand(osu!) adopts the randomization algorithm from official taiko games, which takes 20%/50%/100% of the original notes and switches color.
+- This will theoretically randomize the map enough, but because of its mechanism, some original patterns might appear in a row unchanged.
+- This option will randomly select the color of notes by itself without referencing the original beatmap, which may output a better result.
+
 ### Proportion of Switching Colors
 
 - *Default: 50%*
