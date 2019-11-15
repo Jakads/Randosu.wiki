@@ -24,6 +24,8 @@
     + [True Random Off](#true-random-off)
     + [True Random On](#true-random-on)
   * [osu!taiko](#osutaiko-1)
+    + [True Random Off](#true-random-off-1)
+    + [True Random On](#true-random-on-1)
   * [osu!mania](#osumania-1)
     + [Scatter Off](#scatter-off)
     + [Scatter On](#scatter-on)
@@ -168,8 +170,15 @@ Randomized .osu files will be created right where your original .osu file is. He
 
 ## osu!taiko
 
+### True Random Off
+
 - Difficulty name: Randomized(*Proportion of Switching Colors*%)\_*Seed*_*Original Difficulty Name*
 - File name: rand(*Proportion of Switching Colors*)\_*Seed*_*Original Difficulty Name*.osu
+
+### True Random On
+
+- Difficulty name: TrueRandomized\_*Seed*_*Original Difficulty Name*
+- File name: truerand\_*Seed*_*Original Difficulty Name*.osu
 
 ## osu!mania
 
