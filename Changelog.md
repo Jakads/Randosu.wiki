@@ -12,15 +12,40 @@ This changelog strictly follows https://keepachangelog.com
   * I have no idea how to do this though
 - Calculate the end of sliders to prevent sliderends going out of bounds
   * Any help about this is greatly appreciated
-- True Random in Taiko
+
+## [0.3.1] : 2019-11-16
+
+#### ***It wasn't working and I was unaware of it for 4 whole days Update***
+
+### Added
+
+- taiko: The new TrueRandom option will let you experience a better algorithm for randomizing.  
+Current algorithm uses the same one that the official taiko games do, which doesn't shuffle the colors that well.
+- More messages and reconfiguration on the chances of displaying each one.
+
+### Changed
+
+- Minor changes on phrasing. (True Random? -> Enable True Random?)
+- taiko: Crashlog now counts notes and othernotes(Sliders, Spinners) seperately.
+
+### Fixed
+
+- Fix program being stuck indefinitely when trying to randomize.  
+This is due to a big oversight. Technical details are written [here](https://github.com/pyinstaller/pyinstaller/wiki/Recipe-Multiprocessing).
+- Fix crash if the beatmap metadata contains "@". (e.g. cosMo＠暴走P)
+- taiko: Fix crashlog not outputting object's ms properly.
 
 ## [0.3.0] : 2019-11-12
 
 #### ***HelpImStuckException Update***
 
+#### **WARNING: THIS VERSION IS NOT ABLE TO START PROPERLY** DUE TO AN OVERSIGHT
+
+#### **PLEASE UPDATE TO THE LATEST VERSION IF YOU STILL HAVE THIS**
+
 ### Added
 
-- Crashlog now contains a whole lot information before, from importing BPMs and objects to randomization results per object, plus some secret debugging variables!  
+- Crashlog now contains a whole lot information than before, from importing BPMs and objects to randomization results per object, plus some secret debugging variables!  
   Bare in mind that such crashlog will only be created if and only if the program runs into some problems.
 - HelpImStuckException has been added and will be catched by the program if the program takes 5 seconds to place the next object.  
   This will occur the most often in standard maps containing several notes at once.
@@ -94,7 +119,8 @@ Before it cornered by intuition. Now it corners by calculation.
 - Automatically check newer updates, and download/apply upon user's request.
 - Output a crashlog if the program crashes during randomization.
 
-[Unreleased]: https://github.com/jakads/Randosu/compare/v0.3.0...HEAD
+[Unreleased]: https://github.com/jakads/Randosu/compare/v0.3.1...HEAD
+[0.3.1]: https://github.com/jakads/Randosu/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/jakads/Randosu/compare/v0.2.1...v0.3.0
 [0.2.1]: https://github.com/jakads/Randosu/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/jakads/Randosu/compare/v0.1.1...v0.2.0
