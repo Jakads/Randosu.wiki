@@ -13,6 +13,7 @@
     + [Min Scale Factor & Max Scale Factor](#min-scale-factor--max-scale-factor)
     + [Chance of Red Anchors](#chance-of-red-anchors)
   * [osu!taiko](#osutaiko)
+    + [True Random](#true-random-1)
     + [Proportion of Switching Colors](#proportion-of-switching-colors)
   * [osu!mania](#osumania)
     + [Scatter](#scatter)
