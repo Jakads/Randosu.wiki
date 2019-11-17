@@ -2,6 +2,8 @@
 
 This changelog strictly follows https://keepachangelog.com
 
+Each update contains new random intro / crashlog messages.
+
 ## [Unreleased]
 
 - Debug feature (Secret settings)
@@ -13,6 +15,23 @@ This changelog strictly follows https://keepachangelog.com
 - Calculate the end of sliders to prevent sliderends going out of bounds
   * Any help about this is greatly appreciated
 
+## [0.3.2] : 2019-11-17
+
+#### ***Better Logging Update***
+
+### Added
+
+- Crashlog now displays process' traceback if the error happens during parsing.
+
+### Changed
+
+- Minor changes on phrasing in crashlog.
+- KeyboardInterrupt (quitting program with Ctrl+C) is now not counted as crashing thus not creating a crashlog.
+
+### Fixed
+
+- mania: Fix crash if Scatter is not selected.
+
 ## [0.3.1] : 2019-11-16
 
 #### ***It wasn't working and I was unaware of it for 4 whole days Update***
@@ -20,8 +39,8 @@ This changelog strictly follows https://keepachangelog.com
 ### Added
 
 - taiko: The new TrueRandom option will let you experience a better algorithm for randomizing.  
-Current algorithm uses the same one that the official taiko games do, which doesn't shuffle the colors that well.
-- More messages and reconfiguration on the chances of displaying each one.
+  Current algorithm uses the same one that the official taiko games do, which doesn't shuffle the colors that well.
+- Reconfiguration on the chances of displaying each intro messages.
 
 ### Changed
 
@@ -31,7 +50,7 @@ Current algorithm uses the same one that the official taiko games do, which does
 ### Fixed
 
 - Fix program being stuck indefinitely when trying to randomize.  
-This is due to a big oversight. Technical details are written [here](https://github.com/pyinstaller/pyinstaller/wiki/Recipe-Multiprocessing).
+  This is due to a big oversight. Technical details are written [here](https://github.com/pyinstaller/pyinstaller/wiki/Recipe-Multiprocessing).
 - Fix crash if the beatmap metadata contains "@". (e.g. cosMo＠暴走P)
 - taiko: Fix crashlog not outputting object's ms properly.
 
@@ -119,7 +138,8 @@ Before it cornered by intuition. Now it corners by calculation.
 - Automatically check newer updates, and download/apply upon user's request.
 - Output a crashlog if the program crashes during randomization.
 
-[Unreleased]: https://github.com/jakads/Randosu/compare/v0.3.1...HEAD
+[Unreleased]: https://github.com/jakads/Randosu/compare/v0.3.2...HEAD
+[0.3.2]: https://github.com/jakads/Randosu/compare/v0.3.1...v0.3.2
 [0.3.1]: https://github.com/jakads/Randosu/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/jakads/Randosu/compare/v0.2.1...v0.3.0
 [0.2.1]: https://github.com/jakads/Randosu/compare/v0.2.0...v0.2.1
